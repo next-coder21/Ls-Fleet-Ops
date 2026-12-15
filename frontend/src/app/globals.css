@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "../design-system/tokens/theme.css";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--cm-canvas);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--cm-canvas);
+  color: var(--cm-text-primary);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cm-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--cm-selection);
+  color: var(--cm-text-primary);
+}

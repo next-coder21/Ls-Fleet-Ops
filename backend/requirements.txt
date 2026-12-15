@@ -1,0 +1,19 @@
+# Web API and configuration
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+argon2-cffi==25.1.0
+
+# Persistence and migrations
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.10
+GeoAlchemy2==0.21.0
+
+# Background work and Valkey-backed broker/cache
+celery[redis]==5.7.0
+redis==6.4.0
+
+# Route optimisation
+ortools==9.15.6755
